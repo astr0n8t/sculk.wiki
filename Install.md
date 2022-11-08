@@ -1,6 +1,6 @@
 # Install
 
-Once the [setup](./SETUP.md) script has been run, you can run the following and follow the prompts:
+Once the [setup](./SETUP) script has been run, you can run the following and follow the prompts:
 ```
 make
 ```
@@ -21,6 +21,6 @@ The WireGuard configuration is configured to use the Adguard Home instance for D
 
 The Adguard Home instance has the same password as your VM.
 
-The vaultwarden instance has signups enabled so you can create a new account.  You can also disable this after you have created your account by changing the environment variable in the [docker-compose.yaml](../ansible/templates/docker-compose.yaml) file.
+The vaultwarden instance has signups enabled so you can create a new account.  You can also disable this after you have created your account by changing the environment variable in the [docker-compose.yaml](https://github.com/astr0n8t/sculk/blob/main/ansible/templates/docker-compose.yaml) file.
 
 Note: it takes time for the Let's Encrypt certificates to be provisioned so it might take a few moments for the services to become available.
