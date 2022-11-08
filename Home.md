@@ -18,12 +18,12 @@ This project is meant to be a starting point for beginning homelabbers and enthu
 
 ## Requirements
 
-See [REQUIREMENTS.md](./REQUIREMENTS)
+See [REQUIREMENTS](./REQUIREMENTS)
 
 ## Setup
 
-See [SETUP.md](./SETUP)
+See [SETUP](./SETUP)
 
 ## Deployment
 
-See [DEPLOYMENT.md](./INSTALL)
+See [INSTALL](./INSTALL)
