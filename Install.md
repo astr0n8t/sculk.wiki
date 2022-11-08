@@ -15,7 +15,7 @@ This will run all necessary commands to setup and initialize the sculk project i
 
 # Post-Install
 
-Once complete, you will be able to load the *client.conf* WireGuard configuration into your WireGuard client and connect.  Once connected, you can access the vaultwarden instance at https://vaultwarden.\<yourdomain\>.duckdns.org and the Adguard Home instance at https://dns.\<yourdomain\>.duckdns.org.  You can also SSH into the VM at \<yourusername\>@sculk.\<yourdomain\>.duckdns.org.
+Once complete, you will be able to load the *client.conf* WireGuard configuration into your WireGuard client and connect.  Once connected, you can access the vaultwarden instance at **https://vaultwarden.yourdomain.duckdns.org** and the Adguard Home instance at **https://dns.yourdomain.duckdns.org**.  You can also SSH into the VM at **yourusername@sculk.yourdomain.duckdns.org**.
 
 The WireGuard configuration is configured to use the Adguard Home instance for DNS by default.
 
