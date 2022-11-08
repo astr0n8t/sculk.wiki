@@ -45,3 +45,7 @@ Terraform Cloud allows you to store the Terraform state remotely.  This helps in
 Sign up for free here (5 projects for free): https://cloud.hashicorp.com/products/terraform
 
 Create a new organization and workspace, and [set the workspace to local execution.](https://developer.hashicorp.com/terraform/cloud-docs/workspaces/settings#execution-mode)
+
+# Next
+
+Next continue to [setup](./SETUP)
