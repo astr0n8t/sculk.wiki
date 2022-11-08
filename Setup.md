@@ -1,6 +1,6 @@
 # Setup
 
-Once all of the [requirements](./REQUIREMENTS.md) are setup, the install script can be initialized with once command:
+Once all of the [requirements](./REQUIREMENTS) are setup, the install script can be initialized with once command:
 ```
 make setup
 ```
