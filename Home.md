@@ -26,4 +26,4 @@ See [SETUP.md](./SETUP)
 
 ## Deployment
 
-See [DEPLOYMENT.md](./DEPLOYMENT)
+See [DEPLOYMENT.md](./INSTALL)
